@@ -1,1 +1,2 @@
-Welcome to the tokomaharaja wiki!
+Selamat datang di toko Maharaja
+
