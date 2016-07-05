@@ -1,4 +1,4 @@
-_Tutorial ini dibuat untuk membantu para pembeli dan pelanggan toko Maharaja, https://github.com/agusk/tokomaharaja. Dengan membeli produk-produk toko Maharaja maka anda secara tidak langsung membantu atau mendonasi proyek ini_
+_Tutorial ini dibuat untuk membantu para pembeli dan pelanggan toko Maharaja, https://www.tokopedia.com/tokomaharaja. Dengan membeli produk-produk toko Maharaja maka anda secara tidak langsung membantu atau mendonasi proyek ini._
 
 ## Menghubungkan GPS Receiver U-blox NEO-6M ke Arduino
 
