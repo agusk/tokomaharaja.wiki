@@ -8,7 +8,7 @@ Berikut ini wiring nya:
 * Modul GPS VCC dihubungkan ke 5V atau V3.3 Arduino
 * Modul GPS GND dihubungkan ke GND Arduino
 * Modul GPS TX dihubungkan ke digital pin 5 Arduino
-* Modul GPS VCC dihubungkan ke digital pin 11 Arduino
+* Modul GPS RX dihubungkan ke digital pin 11 Arduino
 * Modul GPS PPS dihubungkan ke GND Arduino
 
 
